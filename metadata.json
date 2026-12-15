@@ -1,0 +1,6 @@
+{
+  "name": "Oasis Ville Verte Immo - Immobilier Bouskoura & Casablanca",
+  "description": "Agence immobilière de prestige à Bouskoura et Casablanca. Vente et location d'appartements, villas de luxe et terrains titrés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

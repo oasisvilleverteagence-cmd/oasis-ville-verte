@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap');
+
+:root {
+  --emerald-deep: #052E16;
+  --emerald-rich: #0A3D1F;
+  --emerald-dark: #0F4C26;
+  --cream-oasis: #FAF7EF;
+  --cream-surface: #F4EFE0;
+  --dark-text: #10261A;
+  --gold-primary: #D4AF37;
+  --gold-dark: #B8860B;
+  --gold-light: #F5D77A;
+}
+
+body {
+  background-color: #FAF7EF;
+  color: #10261A;
+  font-family: 'Montserrat', sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-luxury {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+/* Gold Gradient Effects */
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #B8860B 0%, #D4AF37 50%, #F5D77A 100%);
+}
+
+.bg-gold-gradient-subtle {
+  background: linear-gradient(135deg, rgba(184, 134, 11, 0.15) 0%, rgba(212, 175, 55, 0.25) 50%, rgba(245, 215, 122, 0.15) 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #B8860B 0%, #D4AF37 40%, #F5D77A 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gold-gradient {
+  border-image: linear-gradient(to right, #B8860B, #D4AF37, #F5D77A, #B8860B) 1;
+}
+
+/* Emerald Brand Helpers */
+.bg-emerald-deep {
+  background-color: #052E16;
+}
+
+.bg-emerald-rich {
+  background-color: #0A3D1F;
+}
+
+.bg-emerald-dark {
+  background-color: #0F4C26;
+}
+
+.text-emerald-rich {
+  color: #0A3D1F;
+}
+
+.border-gold {
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+.border-gold-strong {
+  border-color: #D4AF37;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #052E16;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8860B;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Print Friendly Rules */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: white !important;
+    color: black !important;
+  }
+}
