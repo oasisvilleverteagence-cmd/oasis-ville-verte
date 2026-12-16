@@ -99,7 +99,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       },
     ],
     sameAs: [
-      'https://www.facebook.com/p/Oasis-ville-verte-immo-61572232508904/',
+      'https://www.facebook.com/people/Oasis-Ville-Verte-Immo/61596283349233/',
       'https://www.instagram.com/oasis_ville_verte/',
     ],
   };

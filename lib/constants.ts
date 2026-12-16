@@ -28,7 +28,7 @@ export const INITIAL_SITE_SETTINGS: SiteSettings = {
     en: 'Monday – Friday: 9:00 AM – 7:00 PM | Saturday: 9:30 AM – 2:00 PM',
   },
   socials: {
-    facebook: 'https://www.facebook.com/p/Oasis-ville-verte-immo-61572232508904/',
+    facebook: 'https://www.facebook.com/people/Oasis-Ville-Verte-Immo/61596283349233/',
     instagram: 'https://www.instagram.com/oasis_ville_verte/',
     linkedin: 'https://www.linkedin.com/company/oasis-ville-verte-immo',
   },
