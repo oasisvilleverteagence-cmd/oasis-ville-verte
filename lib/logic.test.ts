@@ -219,10 +219,10 @@ test('Property filtering tests', () => {
 });
 
 test('Modular Auth Service tests', async () => {
-  const { authService } = await import('./auth/authService');
+  const { authService, LOCAL_DEV_AUTH_KEY } = await import('./auth/authService');
 
-  // Successful login with default key
-  const successResult = await authService.login('oasis2026');
+  // Successful login with the non-secret local dev key
+  const successResult = await authService.login(LOCAL_DEV_AUTH_KEY);
   assert.equal(successResult.success, true);
   assert.ok(successResult.user);
   assert.equal(successResult.user?.role, 'superadmin');

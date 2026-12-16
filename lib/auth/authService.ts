@@ -25,17 +25,21 @@ const STORAGE_AUTH_KEY = 'ovvi_admin_auth_session';
 const STORAGE_USER_KEY = 'ovvi_admin_user_profile';
 
 /**
+ * Non-secret key accepted only by the local / unit-test adapter below.
+ * It never grants access to the real admin API, which checks the bcrypt hash
+ * stored in PostgreSQL. Never put a real password here.
+ */
+export const LOCAL_DEV_AUTH_KEY = 'local-dev-only';
+
+/**
  * Local / Unit-Test Adapter (used in Node test runner when window is undefined)
  */
 export class LocalDevAuthAdapter implements IAuthService {
-  private defaultDemoPassword = process.env.NEXT_PUBLIC_ADMIN_DEMO_KEY || 'oasis2026';
-  private secondaryKey = 'admin';
-
   async login(password: string, username = 'admin@oasisvilleverteimmo.ma'): Promise<AuthResult> {
     await new Promise((resolve) => setTimeout(resolve, 100));
     const cleanPass = password.trim();
 
-    if (cleanPass === this.defaultDemoPassword || cleanPass === this.secondaryKey) {
+    if (cleanPass === LOCAL_DEV_AUTH_KEY) {
       const user: AdminUser = {
         id: 'usr_ovvi_001',
         username,

@@ -85,7 +85,10 @@ async function seed() {
     )
         .trim()
         .toLowerCase();
-    const adminPassword = (process.env.ADMIN_PASSWORD || 'oasis2026').trim();
+    const adminPassword = (process.env.ADMIN_PASSWORD || '').trim();
+    if (adminPassword.length < 8) {
+        throw new Error('ADMIN_PASSWORD must be set (min 8 chars) before seeding the admin user.');
+    }
     const passwordHash = await bcrypt.hash(adminPassword, 12);
 
     await db
