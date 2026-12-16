@@ -3,6 +3,9 @@ import './globals.css';
 import { AppProvider } from '@/context/AppContext';
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.APP_URL || process.env.URL || 'https://oasisvilleverteimmo.ma'
+  ),
   title: 'Oasis Ville Verte Immo | Immobilier de Prestige & Terrains Titrés au Maroc',
   description:
     'Maison de courtage et conseil en investissement immobilier basée à Bouskoura. Sélection exclusive de villas d’exception, penthouses et terrains titrés à Bouskoura, Casablanca, Marrakech, Rabat et sur tout le Royaume.',
@@ -22,8 +25,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Oasis Ville Verte Immo' }],
   icons: {
-    icon: '/assets/aistudio/OVVI_Logo.webp',
-    apple: '/assets/aistudio/OVVI_Logo.webp',
+    icon: '/assets/brand/OVVI_Logo.webp',
+    apple: '/assets/brand/OVVI_Logo.webp',
   },
   openGraph: {
     title: 'Oasis Ville Verte Immo | Agence Immobilière Bouskoura & Casablanca',
@@ -34,7 +37,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/assets/aistudio/OVVI_Logo.webp',
+        url: '/assets/brand/OVVI_Logo.webp',
         width: 1200,
         height: 800,
         alt: 'Oasis Ville Verte Immo Logo',
@@ -45,7 +48,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Oasis Ville Verte Immo | Immobilier Bouskoura & Casablanca',
     description: "Vente et location de villas de luxe, appartements et terrains titrés à Bouskoura Ville Verte.",
-    images: ['/assets/aistudio/OVVI_Logo.webp'],
+    images: ['/assets/brand/OVVI_Logo.webp'],
   },
 };
 
@@ -57,8 +60,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     description:
       "Cabinet de conseil immobilier et transactions de prestige à Bouskoura, Grand Casablanca et partout au Maroc.",
     url: 'https://oasisvilleverteimmo.ma',
-    logo: 'https://oasisvilleverteimmo.ma/assets/aistudio/OVVI_Logo.webp',
-    image: 'https://oasisvilleverteimmo.ma/assets/aistudio/OVVI_Logo.webp',
+    logo: 'https://oasisvilleverteimmo.ma/assets/brand/OVVI_Logo.webp',
+    image: 'https://oasisvilleverteimmo.ma/assets/brand/OVVI_Logo.webp',
     telephone: '+212661307200',
     priceRange: 'MAD',
     address: {

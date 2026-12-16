@@ -12,7 +12,7 @@ export default function NotFound() {
       {/* Agency Logo */}
       <div className="relative w-44 h-44 sm:w-52 sm:h-52 mb-6 shrink-0">
         <Image
-          src="/assets/aistudio/OVVI_Logo.webp"
+          src="/assets/brand/OVVI_Logo.webp"
           alt="Oasis Ville Verte Immo"
           fill
           priority

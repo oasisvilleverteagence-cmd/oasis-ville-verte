@@ -1,20 +1,23 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Oasis Ville Verte Immo
 
-# Run and deploy your AI Studio app
+Plateforme immobilière bilingue (FR/EN) dédiée à l'immobilier de prestige à Bouskoura, Casablanca et partout au Maroc.
 
-This contains everything you need to run your app locally.
+## Stack Technique
 
-View your app in AI Studio: https://ai.studio/apps/08f6f25c-b204-409b-88fc-067d45cd1b96
+- **Framework :** Next.js 15 (App Router) · React 19 · TypeScript
+- **Styles :** Tailwind CSS v4 · Lucide Icons
+- **Base de données :** PostgreSQL + Drizzle ORM
+- **Médias :** ImageKit CDN (compression WebP côté client et transformations dynamiques)
+- **Authentification :** Sessions signées HMAC-SHA256 via cookies `HttpOnly` (`bcryptjs`)
 
-## Run Locally
+## Prérequis
 
-**Prerequisites:**  Node.js
+- Node.js 20+
+- Une base de données PostgreSQL (ex. Neon)
+- Un compte ImageKit.io pour l'hébergement des photos
 
+## Installation Locale
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. **Installer les dépendances :**
+   ```bash
+   npm install

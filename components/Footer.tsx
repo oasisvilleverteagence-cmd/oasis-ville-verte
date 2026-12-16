@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
             <div className="flex items-center gap-3">
               <div className="relative w-16 h-16 shrink-0">
                 <Image
-                  src="/assets/aistudio/OVVI_Logo.webp"
+                  src="/assets/brand/OVVI_Logo.webp"
                   alt="Oasis Ville Verte Immo"
                   fill
                   loading="lazy"

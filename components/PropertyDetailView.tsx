@@ -444,7 +444,7 @@ export const PropertyDetailView: React.FC<PropertyDetailViewProps> = ({ property
               <div className="flex items-center gap-3 pb-4 border-b border-slate-100">
                 <div className="relative w-12 h-12 rounded-full overflow-hidden border border-[#D4AF37]">
                   <Image
-                    src="/assets/aistudio/OVVI_Logo.webp"
+                    src="/assets/brand/OVVI_Logo.webp"
                     alt="Agent Oasis Immo"
                     fill
                     loading="lazy"

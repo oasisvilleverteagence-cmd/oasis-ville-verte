@@ -69,7 +69,7 @@ export const Header: React.FC = () => {
           >
             <div className="relative w-20 h-16 sm:w-24 sm:h-20 overflow-hidden rounded-md transition-transform duration-300 group-hover:scale-105 shrink-0">
               <Image
-                src="/assets/aistudio/OVVI_Logo.webp"
+                src="/assets/brand/OVVI_Logo.webp"
                 alt="Oasis Ville Verte Immo Logo"
                 fill
                 priority
@@ -194,7 +194,7 @@ export const Header: React.FC = () => {
             <div className="flex items-center gap-3">
               <div className="relative w-10 h-10">
                 <Image
-                  src="/assets/aistudio/OVVI_Logo.webp"
+                  src="/assets/brand/OVVI_Logo.webp"
                   alt="Logo"
                   fill
                   loading="lazy"
